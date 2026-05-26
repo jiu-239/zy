@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>非遗数字展厅 · 皮影戏首页</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body { font-family: 'Microsoft YaHei', sans-serif; background: #fef9f0; }
+        .navbar-brand { font-weight: 700; letter-spacing: 2px; }
+        .bg-danger-custom { background: linear-gradient(135deg, #b52b2b 0%, #8b1a1a 100%); }
+        .carousel-item img { max-height: 480px; object-fit: cover; filter: brightness(0.85); }
+        .carousel-caption { background: rgba(0,0,0,0.5); border-radius: 1rem; backdrop-filter: blur(2px); }
+        .btn-danger-custom { background-color: #c0392b; border-color: #a82313; padding: 8px 28px; border-radius: 40px; }
+        .btn-danger-custom:hover { background-color: #a82313; transform: scale(1.02); }
+        footer { background: #2c1a12; border-top: 3px solid #dc3545; }
+        .section-title { position: relative; display: inline-block; padding-bottom: 12px; }
+        .section-title:after { content: ''; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: 70px; height: 3px; background: #dc3545; border-radius: 2px; }
+        .badge-tradition { background: #dc3545; color: white; padding: 0.3rem 1rem; border-radius: 20px; font-size: 0.9rem; display: inline-block; margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger-custom sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-projector-fill me-2"></i>皮影戏数字馆</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">首页</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">作品展示</a></li>
+                    <li class="nav-item"><a class="nav-link" href="story.html">传承人故事</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">互动留言</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://q4.itc.cn/images01/20250702/90d50b063c924ffc96ffc9720a95fa44.png" class="d-block w-100" alt="皮影戏表演">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="fw-bold">光影交错 · 千年绝技</h2>
+                    <p>一口叙说千古事，双手对舞百万兵</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://q0.itc.cn/q_70/images03/20250929/cbae140eaca14feb860d5f92b23f1ad2.jpeg" class="d-block w-100" alt="皮影雕刻">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>指尖匠心 · 牛皮雕刻</h2>
+                    <p>刀笔传神，百代匠心</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="badge-tradition">国家级非物质文化遗产</div>
+                <h2 class="display-6 fw-semibold">皮影戏 · 灯影下的东方戏剧</h2>
+                <p class="lead mt-3">皮影戏，又称“影子戏”，是一种以兽皮或纸板做成人物剪影来表演故事的民间戏剧。始于西汉，兴于唐宋，2011年入选联合国教科文组织非物质文化遗产名录。</p>
+                <p>透过光影与唱腔，艺人操纵影人演绎历史传奇。如今，我们用数字技术让经典造型重现，让传统文化永续光彩。</p>
+                <a href="gallery.html" class="btn btn-danger-custom mt-2">探索经典作品 <i class="bi bi-arrow-right-short"></i></a>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://img95.699pic.com/photo/50115/4180.jpg_wh300.jpg" class="img-fluid rounded-4 shadow-lg" alt="皮影戏演出">
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-white text-center py-4">
+        <div class="container"><p class="mb-0">© 2026 非遗数字展示项目 · 皮影戏 | 光影不灭 匠心永传</p></div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

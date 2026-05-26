@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>皮影作品展示 · 非遗数字馆</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body { font-family: 'Microsoft YaHei', sans-serif; background: #fef9f0; }
+        .navbar-brand { font-weight: 700; }
+        .bg-danger-custom { background: linear-gradient(135deg, #b52b2b 0%, #8b1a1a 100%); }
+        .card { transition: all 0.3s ease; border: none; border-radius: 1.2rem; overflow: hidden; }
+        .card:hover { transform: translateY(-8px); box-shadow: 0 20px 30px -12px rgba(0,0,0,0.2); }
+        .card-img-top { height: 220px; object-fit: cover; }
+        .btn-danger-sm { background-color: #c0392b; border-radius: 40px; padding: 6px 20px; }
+        footer { background: #2c1a12; border-top: 3px solid #dc3545; }
+        .section-title:after { content: ''; display: block; width: 70px; height: 3px; background: #dc3545; margin: 10px auto 0; border-radius: 2px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger-custom sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-projector-fill me-2"></i>皮影戏数字馆</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">作品展示</a></li>
+                    <li class="nav-item"><a class="nav-link" href="story.html">传承人故事</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">互动留言</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-2 fw-bold">经典皮影作品</h2>
+            <p class="text-center text-secondary mb-5 section-title">匠心雕刻 · 生旦净丑 栩栩如生</p>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/piyingrenwuwujiang_8339955.jpg" class="card-img-top" alt="武将皮影" onerror="this.src='https://picsum.photos/id/104/400/300';">
+                        <div class="card-body">
+                            <h5 class="card-title">武将关公造型</h5>
+                            <p class="card-text">传统皮影中的武将造型，线条刚劲有力，甲胄细节繁复。</p>
+                            <button class="btn btn-danger-sm btn-danger" data-bs-toggle="modal" data-bs-target="#detailModal" onclick="showDetail('武将关公造型', 'assets/images/piyingrenwuwujiang_8339955.jpg')">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/dcc657f1be7b966ea4369e85a6db195ee97247ab12fb2-a9syst_fw658.webp" class="card-img-top" alt="旦角皮影" onerror="this.src='https://picsum.photos/id/30/400/300';">
+                        <div class="card-body">
+                            <h5 class="card-title">旦角·贵妃形象</h5>
+                            <p class="card-text">细腻柔美，发饰衣纹流丽婉转，尽显古典韵味。</p>
+                            <button class="btn btn-danger-sm btn-danger" data-bs-toggle="modal" data-bs-target="#detailModal" onclick="showDetail('旦角·贵妃形象', 'assets/images/dcc657f1be7b966ea4369e85a6db195ee97247ab12fb2-a9syst_fw658.webp')">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100 shadow-sm"><img src="https://gips1.baidu.com/it/u=1628397764,2346325037&fm=3074&app=3074&f=JPEG" class="card-img-top"><div class="card-body"><h5 class="card-title">生角·文生书生</h5><p class="card-text">温文尔雅，线条流畅，展现皮影中文秀气度。</p><button class="btn btn-danger-sm btn-danger" data-bs-toggle="modal" data-bs-target="#detailModal" onclick="showDetail('文生书生', 'https://picsum.photos/id/91/400/300')">查看详情</button></div></div></div>
+                <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100 shadow-sm"><img src="https://q7.itc.cn/q_70/images03/20250412/2734706d75ad4dd39e42fc564c511d48.jpeg" class="card-img-top"><div class="card-body"><h5 class="card-title">净角·花脸将军</h5><p class="card-text">粗犷豪放，用色对比强烈，彰显武净神采。</p><button class="btn btn-danger-sm btn-danger" data-bs-toggle="modal" data-bs-target="#detailModal" onclick="showDetail('净角花脸', 'https://picsum.photos/id/106/400/300')">查看详情</button></div></div></div>
+                <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100 shadow-sm"><img src="https://b0.bdstatic.com/dab13a178f75dc41d3b5dedf443c807b.jpg" class="card-img-top"><div class="card-body"><h5 class="card-title">丑角·滑稽伶人</h5><p class="card-text">诙谐夸张，为皮影戏增添幽默色彩。</p><button class="btn btn-danger-sm btn-danger" data-bs-toggle="modal" data-bs-target="#detailModal" onclick="showDetail('丑角皮影', 'https://picsum.photos/id/15/400/300')">查看详情</button></div></div></div>
+                <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100 shadow-sm"><img src="https://gips3.baidu.com/it/u=2746345894,2230876161&fm=3074&app=3074&f=JPEG?w=1040&h=1305&type=normal&func=T" class="card-img-top"><div class="card-body"><h5 class="card-title">神怪·龙王造型</h5><p class="card-text">神话皮影，色彩神秘，融合民间信仰。</p><button class="btn btn-danger-sm btn-danger" data-bs-toggle="modal" data-bs-target="#detailModal" onclick="showDetail('龙王神怪', 'https://picsum.photos/id/29/400/300')">查看详情</button></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="detailModal" tabindex="-1"><div class="modal-dialog modal-lg"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title" id="modalTitle">作品详情</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div><div class="modal-body text-center"><img id="modalImage" src="" class="img-fluid mb-3" style="max-height:400px"><p>该作品展示了皮影戏中典型的造型特征与雕刻技法。</p></div></div></div></div>
+
+    <footer class="text-white text-center py-4 mt-5"><div class="container"><p class="mb-0">© 2026 非遗数字展示项目 · 皮影戏</p></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>function showDetail(title, imgSrc){ document.getElementById("modalTitle").innerText=title; document.getElementById("modalImage").src=imgSrc; }</script>
+</body>
+</html>

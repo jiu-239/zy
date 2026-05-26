@@ -1,0 +1,16 @@
+/* 全局样式 */
+body {
+    font-family: "Microsoft YaHei", sans-serif;
+}
+
+/* Banner 自适应高度 */
+.carousel-item img {
+    max-height: 450px;
+    object-fit: cover;
+}
+
+/* 卡片悬停效果 */
+.card:hover {
+    transform: translateY(-5px);
+    transition: all .3s ease;
+}
